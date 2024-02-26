@@ -7,8 +7,18 @@
 
 ## We <3 Web van Yolijn van der kolk (24-11-2023)
 
+![20240226_173152](https://github.com/Shannafdnd/we-love-web-notes/assets/144009693/02b3d465-2ad8-4819-92d4-29ee08c76022)
+![20240226_173143](https://github.com/Shannafdnd/we-love-web-notes/assets/144009693/5067f8ea-ba74-4e47-801f-ee82e68a3b25)
+
+
 ## We <3 Web van Julia Miocene (24-11-2023)
+![20240226_173219](https://github.com/Shannafdnd/we-love-web-notes/assets/144009693/d53456ef-b5e2-4bad-9ddc-41cb08f94e9b)
+![20240226_173201](https://github.com/Shannafdnd/we-love-web-notes/assets/144009693/3f2f9344-db5f-40b8-b066-7576002d57e6)
+
 
 ## We <3 Web van Fenna de Wilde (19-1-2024)
 
 ## We <3 Web van Simon Riisnæs Dagfinrud (16-2-2024)
+![20240226_173251](https://github.com/Shannafdnd/we-love-web-notes/assets/144009693/219f9a0c-556f-4c06-bda9-aefcd480a255)
+![20240226_173242](https://github.com/Shannafdnd/we-love-web-notes/assets/144009693/3bc8cefe-a258-48a7-893f-0bdeb9f6583f)
+
