@@ -49,3 +49,10 @@ Correcte semantiek
 ![20240226_173251](https://github.com/Shannafdnd/we-love-web-notes/assets/144009693/219f9a0c-556f-4c06-bda9-aefcd480a255)
 
 
+## We love web van Sanne Zwagerman 
+![20240621_122951 (1)](https://github.com/Shannafdnd/we-love-web-notes/assets/144009693/6fa05266-6a2e-44b8-9208-f96dce9b4fa1)
+![20240621_122954](https://github.com/Shannafdnd/we-love-web-notes/assets/144009693/71713030-953b-45ea-9632-23dea06e9958)
+![20240621_123003](https://github.com/Shannafdnd/we-love-web-notes/assets/144009693/1a83dffb-377c-4dff-b4b4-df4c277e4c15)
+
+## We love web van Jad (learn javascript)
+![20240621_123241 (1)](https://github.com/Shannafdnd/we-love-web-notes/assets/144009693/ccf3ea58-7ecc-4d21-866f-455ad9280fc9)
